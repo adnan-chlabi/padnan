@@ -1,0 +1,15 @@
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; user-select: none; }
+html, body {
+  margin: 0; height: 100%; background: #0a0a12; color: #fff;
+  font-family: system-ui, -apple-system, sans-serif; overflow: hidden; touch-action: manipulation;
+}
+.row { display: flex; align-items: center; gap: 8px; }
+.btn, select {
+  padding: 10px 6px; border-radius: 12px; border: 1px solid #23233a;
+  background: #12121e; color: #9aa0c8; font-weight: 700;
+}
+.btn.on { background: #1d1840; color: #fff; border-color: #7c5cff; }
+input[type='range'] { accent-color: #ff2bd6; }
+.scroll { flex: 1; min-height: 0; overflow-y: auto; }
+.list { display: flex; flex-direction: column; gap: 12px; }
+.list > * { flex-shrink: 0; }
