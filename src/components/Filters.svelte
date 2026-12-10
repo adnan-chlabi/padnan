@@ -29,6 +29,6 @@
 
 <style>
   .btn { flex: 1; }
-  label { font-size: 13px; color: #9aa0c8; }
+  label { font-size: 13px; color: var(--gris); }
   input { flex: 1; }
 </style>

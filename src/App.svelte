@@ -14,12 +14,14 @@
 </script>
 
 <main>
-  <h1>BEAT PAD</h1>
-  <nav class="row">
-    {#each Object.entries(tabs) as [id, label]}
-      <button class="btn" class:on={page === id} onclick={() => (page = id)}>{label}</button>
-    {/each}
-  </nav>
+  <header>
+    <h1>Beat Pad</h1>
+    <nav>
+      {#each Object.entries(tabs) as [id, label]}
+        <button class:on={page === id} onclick={() => (page = id)}>{label}</button>
+      {/each}
+    </nav>
+  </header>
   {#if page === 'pad'}<PadPage />
   {:else if page === 'presets'}<PresetsPage onopen={open} />
   {:else}<SavesPage onopen={open} />{/if}
@@ -27,9 +29,11 @@
 
 <style>
   main {
-    height: 100dvh; display: flex; flex-direction: column; gap: 10px;
-    padding: calc(12px + env(safe-area-inset-top)) 12px calc(12px + env(safe-area-inset-bottom));
+    height: 100dvh; max-width: 560px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px;
+    padding: calc(14px + env(safe-area-inset-top)) 14px calc(14px + env(safe-area-inset-bottom));
   }
-  h1 { margin: 0; font-size: 22px; letter-spacing: 3px; color: #00f0ff; }
-  nav .btn { flex: 1; }
+  header { display: flex; justify-content: space-between; align-items: end; border-bottom: 2px solid var(--encre); }
+  h1 { margin: 0 0 6px; font-size: 22px; font-weight: 800; font-stretch: 125%; }
+  nav button { background: none; border: 0; border-bottom: 4px solid transparent; padding: 8px 6px; font-size: 13px; font-weight: 600; color: var(--gris); }
+  nav button.on { color: var(--encre); border-color: var(--accent); }
 </style>

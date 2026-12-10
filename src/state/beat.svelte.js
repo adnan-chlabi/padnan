@@ -5,7 +5,7 @@ import { getCtx } from '../audio/context.js'
 
 const copy = (tracks) => tracks.map((t) => ({ id: t.id, steps: [...t.steps] }))
 
-export const beat = $state({ tracks: copy(presets[0].tracks), bpm: presets[0].bpm, running: false, current: -1 })
+export const beat = $state({ tracks: [], bpm: 100, running: false, current: -1 })
 
 let step = 0
 let timer

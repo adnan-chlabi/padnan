@@ -8,7 +8,7 @@
     <strong>{item.name}</strong><span>{item.bpm} BPM</span>
   </div>
   {#each item.tracks as t}
-    <div class="mini" style="--c:{instruments[t.id].color}">
+    <div class="mini">
       <small>{instruments[t.id].name}</small>
       {#each t.steps as on}<i class:on></i>{/each}
     </div>
@@ -20,10 +20,10 @@
 </article>
 
 <style>
-  article { display: flex; flex-direction: column; gap: 6px; padding: 14px; background: #12121e; border-radius: 16px; }
+  article { display: flex; flex-direction: column; gap: 6px; padding: 14px; background: var(--surface); border-radius: 8px; }
   strong { flex: 1; }
-  span, small { color: #9aa0c8; font-size: 12px; }
+  span, small { color: var(--gris); font-size: 12px; }
   .mini { display: grid; grid-template-columns: 56px repeat(8, 1fr); gap: 4px; align-items: center; }
-  i { height: 10px; border-radius: 3px; background: #23233a; }
-  i.on { background: var(--c); }
+  i { height: 10px; border-radius: 3px; background: var(--trait); }
+  i.on { background: var(--encre); }
 </style>

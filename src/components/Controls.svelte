@@ -22,16 +22,16 @@
 
 <div class="row">
   <button class="btn" onclick={saveBeat}>Sauvegarder</button>
-  <button class="btn" class:rec={recording} onclick={toggleRecord}>{recording ? '■ Finir l’audio' : '● Enregistrer l’audio'}</button>
+  <button class="btn" class:rec={recording} onclick={toggleRecord}>{recording ? 'Finir l’audio' : 'Enregistrer l’audio'}</button>
   <button class="btn" onclick={clear}>Effacer</button>
 </div>
-<button class="play" onclick={toggleRun}>{beat.running ? '■ STOP' : '▶ LANCER'}</button>
+<button class="play" onclick={toggleRun}>{beat.running ? 'Arrêter' : 'Lecture'}</button>
 
 <style>
   .btn { flex: 1; }
-  .rec { background: #c9184a; color: #fff; }
+  .rec { background: var(--accent); }
   .play {
-    padding: 16px; border: 0; border-radius: 18px; font-size: 18px; font-weight: 800;
-    color: #0a0a12; background: linear-gradient(90deg, #00f0ff, #ff2bd6);
+    padding: 16px; border: 0; border-radius: 6px; font-size: 18px; font-weight: 800;
+    background: var(--accent);
   }
 </style>
